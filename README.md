@@ -54,4 +54,3 @@ Conecta Apache Spark en tiempo real al topic `alertas-criticas` (requiere manten
 spark-submit --packages org.apache.spark:spark-sql-kafka-0-10_2.13:4.3.0 spark_conteo.py
 spark-submit --packages org.apache.spark:spark-sql-kafka-0-10_2.13:4.3.0 spark_ventana.py
 ```
-*(Nota: Ajusta la versión de Scala y Spark en el paquete conector según la versión instalada en tu entorno).*
