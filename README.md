@@ -1,8 +1,5 @@
 # EC 03.01 - Apache Kafka, MongoDB y Spark Structured Streaming
 
-Este repositorio contiene los scripts desarrollados para las prácticas de transmisión de eventos en tiempo real utilizando **Apache Kafka (modo KRaft)**, **Python**, **MongoDB** y **PySpark Structured Streaming**.
-
----
 
 ## Requisitos previos
 
